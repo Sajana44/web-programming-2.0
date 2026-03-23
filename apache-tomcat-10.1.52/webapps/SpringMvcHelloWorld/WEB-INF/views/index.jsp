@@ -250,16 +250,6 @@ header h1 {
 
 
 
-
-
-
-
-
-
-
-
-
-
   <body>
     <nav class="navbar navbar-expand-lg custom-navbar">
       <div class="container">
@@ -300,7 +290,9 @@ header h1 {
           </li> 
 
           <li class="nav-item">
-            <a class="nav-link" href="/register">Register</a>
+            <a class="nav-link" href="${pageContext.request.contextPath}/register">
+            Register
+            </a>
           </li>
 
          
