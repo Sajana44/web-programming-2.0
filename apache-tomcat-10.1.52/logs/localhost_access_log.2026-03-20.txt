@@ -1,0 +1,10 @@
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:00:56 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 1588
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:01:02 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 1588
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:01:11 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 1226
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:01:12 +0545] "GET /SpringMvcHelloWorld/css/style.css HTTP/1.1" 200 1941
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:01:50 +0545] "POST /SpringMvcHelloWorld/register HTTP/1.1" 200 1157
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:02:11 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 1226
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:02:41 +0545] "POST /SpringMvcHelloWorld/register HTTP/1.1" 200 1158
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:08:02:45 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 1226
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:09:14:55 +0545] "GET /SpringMvcHelloWorld/hello HTTP/1.1" 200 1588
+0:0:0:0:0:0:0:1 - - [20/Mar/2026:09:15:03 +0545] "GET /SpringMvcHelloWorld/register HTTP/1.1" 200 1226

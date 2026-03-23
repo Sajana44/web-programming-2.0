@@ -1,0 +1,570 @@
+16-Mar-2026 08:43:52.713 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 08:43:52.719 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 08:43:52.720 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 08:43:52.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 08:43:52.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 08:43:52.721 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 08:43:52.722 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 08:43:52.722 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 08:43:52.723 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 08:43:52.724 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:43:52.724 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:43:52.766 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 08:43:52.767 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 08:43:52.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 08:43:52.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 08:43:52.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 08:43:52.771 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 08:43:52.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 08:43:52.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 08:43:52.774 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 08:43:52.774 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 08:43:52.776 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 08:43:52.777 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:43:52.777 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:43:52.778 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 08:43:52.799 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 08:43:53.450 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:43:53.526 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1310] milliseconds
+16-Mar-2026 08:43:53.748 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 08:43:53.749 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 08:43:53.831 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 08:43:58.904 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 08:43:59.900 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 08:44:03.246 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 3346 ms
+16-Mar-2026 08:44:03.284 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [9,442] ms
+16-Mar-2026 08:44:03.284 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 08:44:03.392 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [108] ms
+16-Mar-2026 08:44:03.392 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 08:44:04.618 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,226] ms
+16-Mar-2026 08:44:04.618 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 08:44:04.736 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [118] ms
+16-Mar-2026 08:44:04.736 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 08:44:04.866 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [130] ms
+16-Mar-2026 08:44:04.870 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 08:44:04.943 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [73] ms
+16-Mar-2026 08:44:04.960 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:44:05.031 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [11498] milliseconds
+16-Mar-2026 08:44:19.836 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/home
+16-Mar-2026 08:44:19.863 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/home.
+16-Mar-2026 08:46:22.501 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Could not contact [localhost:8005] (base port [8005] and offset [0]). Tomcat may not be running.
+16-Mar-2026 08:46:22.508 SEVERE [main] org.apache.catalina.startup.Catalina.stopServer Error stopping Catalina
+	java.net.ConnectException: Connection refused: connect
+		at java.base/sun.nio.ch.Net.connect0(Native Method)
+		at java.base/sun.nio.ch.Net.connect(Net.java:535)
+		at java.base/sun.nio.ch.Net.connect(Net.java:524)
+		at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:574)
+		at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:282)
+		at java.base/java.net.Socket.connect(Socket.java:665)
+		at java.base/java.net.Socket.connect(Socket.java:603)
+		at java.base/java.net.Socket.<init>(Socket.java:470)
+		at java.base/java.net.Socket.<init>(Socket.java:276)
+		at org.apache.catalina.startup.Catalina.stopServer(Catalina.java:654)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.stopServer(Bootstrap.java:390)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:479)
+16-Mar-2026 08:47:59.317 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 08:47:59.322 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 08:47:59.323 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 08:47:59.324 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 08:47:59.324 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 08:47:59.325 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 08:47:59.325 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 08:47:59.325 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 08:47:59.326 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 08:47:59.327 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:47:59.328 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:47:59.352 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 08:47:59.353 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 08:47:59.354 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 08:47:59.355 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 08:47:59.355 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 08:47:59.356 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 08:47:59.356 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 08:47:59.357 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 08:47:59.357 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 08:47:59.358 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 08:47:59.359 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 08:47:59.360 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:47:59.361 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:47:59.362 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 08:47:59.384 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 08:48:00.083 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:48:00.180 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1299] milliseconds
+16-Mar-2026 08:48:00.408 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 08:48:00.409 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 08:48:00.495 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 08:48:00.550 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+16-Mar-2026 08:48:06.226 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 08:48:07.328 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 08:48:10.971 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 3639 ms
+16-Mar-2026 08:48:11.007 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [10,508] ms
+16-Mar-2026 08:48:11.010 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 08:48:11.122 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [112] ms
+16-Mar-2026 08:48:11.124 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 08:48:12.441 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,317] ms
+16-Mar-2026 08:48:12.441 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 08:48:12.570 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [129] ms
+16-Mar-2026 08:48:12.570 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 08:48:12.679 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [108] ms
+16-Mar-2026 08:48:12.680 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 08:48:12.753 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [74] ms
+16-Mar-2026 08:48:12.764 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:48:12.848 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [12662] milliseconds
+16-Mar-2026 08:48:20.324 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 08:48:20.324 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/style.css
+16-Mar-2026 08:48:20.324 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/dash-product.jpg
+16-Mar-2026 08:48:20.324 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/dashboard.jpg
+16-Mar-2026 08:48:20.354 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/style.css.
+16-Mar-2026 08:48:20.354 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/dash-product.jpg.
+16-Mar-2026 08:48:20.354 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 08:48:20.354 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/dashboard.jpg.
+16-Mar-2026 08:48:20.384 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro2.jpg
+16-Mar-2026 08:48:20.384 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro1.jpg
+16-Mar-2026 08:48:20.387 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro2.jpg.
+16-Mar-2026 08:48:20.387 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro1.jpg.
+16-Mar-2026 08:48:20.400 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro3.jpg
+16-Mar-2026 08:48:20.403 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro3.jpg.
+16-Mar-2026 08:48:20.483 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro4.jpg
+16-Mar-2026 08:48:20.483 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro5.jpg
+16-Mar-2026 08:48:20.487 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro4.jpg.
+16-Mar-2026 08:48:20.487 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro5.jpg.
+16-Mar-2026 08:48:20.492 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro6.jpg
+16-Mar-2026 08:48:20.492 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro7.jpg
+16-Mar-2026 08:48:20.494 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro8.jpg
+16-Mar-2026 08:48:20.494 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro9.jpg
+16-Mar-2026 08:48:20.496 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro7.jpg.
+16-Mar-2026 08:48:20.496 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro6.jpg.
+16-Mar-2026 08:48:20.496 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro8.jpg.
+16-Mar-2026 08:48:20.496 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi1.jpg
+16-Mar-2026 08:48:20.496 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro10.jpg
+16-Mar-2026 08:48:20.496 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro9.jpg.
+16-Mar-2026 08:48:20.500 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi1.jpg.
+16-Mar-2026 08:48:20.500 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro10.jpg.
+16-Mar-2026 08:48:20.504 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi2.jpg
+16-Mar-2026 08:48:20.504 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi3.jpg
+16-Mar-2026 08:48:20.506 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi4.jpg
+16-Mar-2026 08:48:20.506 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi3.jpg.
+16-Mar-2026 08:48:20.506 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi2.jpg.
+16-Mar-2026 08:48:20.506 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi4.jpg.
+16-Mar-2026 08:48:20.506 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi5.jpg
+16-Mar-2026 08:48:20.511 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi7.jpg
+16-Mar-2026 08:48:20.511 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi6.jpg
+16-Mar-2026 08:48:20.511 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi7.jpg.
+16-Mar-2026 08:48:20.512 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi5.jpg.
+16-Mar-2026 08:48:20.514 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi6.jpg.
+16-Mar-2026 08:48:20.514 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi8.jpg
+16-Mar-2026 08:48:20.519 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi8.jpg.
+16-Mar-2026 08:48:20.576 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/front%20video.mp4
+16-Mar-2026 08:48:20.576 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/front%20video.mp4.
+16-Mar-2026 08:48:20.594 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/favicon.png
+16-Mar-2026 08:48:20.594 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/favicon.png.
+16-Mar-2026 08:52:19.658 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/style.css
+16-Mar-2026 08:52:19.658 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 08:52:19.660 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/dashboard.jpg
+16-Mar-2026 08:52:19.660 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/dash-product.jpg
+16-Mar-2026 08:52:19.660 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/style.css.
+16-Mar-2026 08:52:19.662 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 08:52:19.662 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/dash-product.jpg.
+16-Mar-2026 08:52:19.662 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/dashboard.jpg.
+16-Mar-2026 08:52:19.682 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro1.jpg
+16-Mar-2026 08:52:19.682 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro2.jpg
+16-Mar-2026 08:52:19.685 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro2.jpg.
+16-Mar-2026 08:52:19.685 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro1.jpg.
+16-Mar-2026 08:52:19.687 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro3.jpg
+16-Mar-2026 08:52:19.688 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro4.jpg
+16-Mar-2026 08:52:19.688 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro3.jpg.
+16-Mar-2026 08:52:19.690 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro6.jpg
+16-Mar-2026 08:52:19.690 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro5.jpg
+16-Mar-2026 08:52:19.690 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro4.jpg.
+16-Mar-2026 08:52:19.693 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro6.jpg.
+16-Mar-2026 08:52:19.696 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro5.jpg.
+16-Mar-2026 08:52:19.696 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro7.jpg
+16-Mar-2026 08:52:19.697 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro8.jpg
+16-Mar-2026 08:52:19.697 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro7.jpg.
+16-Mar-2026 08:52:19.697 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro8.jpg.
+16-Mar-2026 08:52:19.703 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro10.jpg
+16-Mar-2026 08:52:19.703 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro9.jpg
+16-Mar-2026 08:52:19.705 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi1.jpg
+16-Mar-2026 08:52:19.705 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro10.jpg.
+16-Mar-2026 08:52:19.705 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro9.jpg.
+16-Mar-2026 08:52:19.705 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi1.jpg.
+16-Mar-2026 08:52:19.711 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi3.jpg
+16-Mar-2026 08:52:19.711 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi4.jpg
+16-Mar-2026 08:52:19.708 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi2.jpg
+16-Mar-2026 08:52:19.715 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi5.jpg
+16-Mar-2026 08:52:19.715 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi2.jpg.
+16-Mar-2026 08:52:19.715 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi3.jpg.
+16-Mar-2026 08:52:19.715 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi4.jpg.
+16-Mar-2026 08:52:19.718 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi5.jpg.
+16-Mar-2026 08:52:19.719 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi6.jpg
+16-Mar-2026 08:52:19.724 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi7.jpg
+16-Mar-2026 08:52:19.726 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi6.jpg.
+16-Mar-2026 08:52:19.727 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi7.jpg.
+16-Mar-2026 08:52:19.730 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi8.jpg
+16-Mar-2026 08:52:19.730 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/front%20video.mp4
+16-Mar-2026 08:52:19.734 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/front%20video.mp4.
+16-Mar-2026 08:52:19.734 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi8.jpg.
+16-Mar-2026 08:52:30.818 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+16-Mar-2026 08:52:30.820 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:52:30.871 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+16-Mar-2026 08:52:30.938 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:52:30.965 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:53:46.158 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 08:53:46.164 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 08:53:46.165 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 08:53:46.165 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 08:53:46.166 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 08:53:46.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 08:53:46.167 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 08:53:46.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 08:53:46.168 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 08:53:46.169 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:53:46.169 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:53:46.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 08:53:46.194 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 08:53:46.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 08:53:46.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 08:53:46.195 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 08:53:46.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 08:53:46.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 08:53:46.196 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 08:53:46.197 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 08:53:46.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 08:53:46.198 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 08:53:46.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:53:46.199 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:53:46.200 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 08:53:46.225 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 08:53:46.889 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:53:46.972 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1254] milliseconds
+16-Mar-2026 08:53:47.191 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 08:53:47.192 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 08:53:47.274 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 08:53:47.339 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+16-Mar-2026 08:53:52.887 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 08:53:53.876 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 08:53:57.663 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 3787 ms
+16-Mar-2026 08:53:57.696 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [10,422] ms
+16-Mar-2026 08:53:57.696 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 08:53:57.805 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [109] ms
+16-Mar-2026 08:53:57.808 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 08:53:59.056 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,251] ms
+16-Mar-2026 08:53:59.058 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 08:53:59.181 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [125] ms
+16-Mar-2026 08:53:59.186 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 08:53:59.314 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [128] ms
+16-Mar-2026 08:53:59.314 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 08:53:59.387 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [73] ms
+16-Mar-2026 08:53:59.402 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:53:59.473 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [12492] milliseconds
+16-Mar-2026 08:54:02.422 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 08:54:02.453 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 08:54:35.782 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 08:54:35.787 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 08:54:36.133 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/favicon.png
+16-Mar-2026 08:54:36.134 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/favicon.png.
+16-Mar-2026 08:59:29.224 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 08:59:29.228 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 08:59:29.229 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 08:59:29.229 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 08:59:29.230 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 08:59:29.230 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 08:59:29.230 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 08:59:29.231 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 08:59:29.232 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 08:59:29.232 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:59:29.233 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:59:29.255 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 08:59:29.256 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 08:59:29.256 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 08:59:29.257 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 08:59:29.257 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 08:59:29.257 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 08:59:29.258 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 08:59:29.258 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 08:59:29.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 08:59:29.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 08:59:29.259 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 08:59:29.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:59:29.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 08:59:29.260 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 08:59:29.279 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 08:59:29.792 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:59:29.826 SEVERE [main] org.apache.catalina.util.LifecycleBase.handleSubClassException Failed to initialize component [Connector["http-nio-8080"]]
+	org.apache.catalina.LifecycleException: Protocol handler initialization failed
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1084)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardService.initInternal(StandardService.java:520)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.core.StandardServer.initInternal(StandardServer.java:955)
+		at org.apache.catalina.util.LifecycleBase.init(LifecycleBase.java:122)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:709)
+		at org.apache.catalina.startup.Catalina.load(Catalina.java:732)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.load(Bootstrap.java:299)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:472)
+	Caused by: java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:511)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.netBind(ServerSocketChannelImpl.java:335)
+		at java.base/sun.nio.ch.ServerSocketChannelImpl.bind(ServerSocketChannelImpl.java:297)
+		at org.apache.tomcat.util.net.NioEndpoint.initServerSocket(NioEndpoint.java:264)
+		at org.apache.tomcat.util.net.NioEndpoint.bind(NioEndpoint.java:219)
+		at org.apache.tomcat.util.net.AbstractEndpoint.bindWithCleanup(AbstractEndpoint.java:1431)
+		at org.apache.tomcat.util.net.AbstractEndpoint.init(AbstractEndpoint.java:1444)
+		at org.apache.coyote.AbstractProtocol.init(AbstractProtocol.java:633)
+		at org.apache.coyote.http11.AbstractHttp11Protocol.init(AbstractHttp11Protocol.java:82)
+		at org.apache.catalina.connector.Connector.initInternal(Connector.java:1082)
+		... 11 more
+16-Mar-2026 08:59:29.829 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [969] milliseconds
+16-Mar-2026 08:59:29.968 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 08:59:29.969 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 08:59:30.040 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 08:59:34.049 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 08:59:34.840 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 08:59:35.607 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 08:59:35.610 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 08:59:38.274 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 3434 ms
+16-Mar-2026 08:59:38.307 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [8,259] ms
+16-Mar-2026 08:59:38.307 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 08:59:38.431 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [124] ms
+16-Mar-2026 08:59:38.431 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 08:59:39.530 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,099] ms
+16-Mar-2026 08:59:39.530 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 08:59:39.633 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [103] ms
+16-Mar-2026 08:59:39.633 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 08:59:39.731 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [98] ms
+16-Mar-2026 08:59:39.731 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 08:59:39.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [90] ms
+16-Mar-2026 08:59:39.838 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [10004] milliseconds
+16-Mar-2026 08:59:39.854 SEVERE [main] org.apache.catalina.core.StandardServer.await Failed to create server shutdown socket on address [localhost] and port [8005] (base port [8005] and offset [0])
+	java.net.BindException: Address already in use: bind
+		at java.base/sun.nio.ch.Net.bind0(Native Method)
+		at java.base/sun.nio.ch.Net.bind(Net.java:511)
+		at java.base/sun.nio.ch.Net.bind(Net.java:500)
+		at java.base/sun.nio.ch.NioSocketImpl.bind(NioSocketImpl.java:630)
+		at java.base/java.net.ServerSocket.bind(ServerSocket.java:326)
+		at java.base/java.net.ServerSocket.<init>(ServerSocket.java:222)
+		at org.apache.catalina.core.StandardServer.await(StandardServer.java:531)
+		at org.apache.catalina.startup.Catalina.await(Catalina.java:848)
+		at org.apache.catalina.startup.Catalina.start(Catalina.java:796)
+		at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+		at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+		at org.apache.catalina.startup.Bootstrap.start(Bootstrap.java:342)
+		at org.apache.catalina.startup.Bootstrap.main(Bootstrap.java:473)
+16-Mar-2026 08:59:39.854 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:59:39.856 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+16-Mar-2026 08:59:39.902 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:59:39.912 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 08:59:50.831 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 08:59:50.836 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 09:00:08.828 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+16-Mar-2026 09:00:08.829 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:00:08.875 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+16-Mar-2026 09:00:08.923 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:00:08.939 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:01:01.240 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 09:01:01.246 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 09:01:01.247 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 09:01:01.248 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 09:01:01.249 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 09:01:01.249 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 09:01:01.250 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 09:01:01.250 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 09:01:01.251 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 09:01:01.251 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:01:01.252 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:01:01.278 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 09:01:01.279 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 09:01:01.280 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 09:01:01.280 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 09:01:01.280 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 09:01:01.281 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 09:01:01.281 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 09:01:01.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 09:01:01.282 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 09:01:01.283 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 09:01:01.283 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 09:01:01.284 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:01:01.285 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:01:01.285 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 09:01:01.310 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 09:01:01.815 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:01:01.863 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [983] milliseconds
+16-Mar-2026 09:01:01.986 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 09:01:01.986 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 09:01:02.048 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 09:01:02.088 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+16-Mar-2026 09:01:06.358 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 09:01:07.104 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 09:01:10.264 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 3157 ms
+16-Mar-2026 09:01:10.297 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [8,240] ms
+16-Mar-2026 09:01:10.300 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 09:01:10.394 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [94] ms
+16-Mar-2026 09:01:10.394 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 09:01:11.531 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,137] ms
+16-Mar-2026 09:01:11.531 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 09:01:11.642 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [111] ms
+16-Mar-2026 09:01:11.642 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 09:01:11.755 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [113] ms
+16-Mar-2026 09:01:11.755 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 09:01:11.821 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [66] ms
+16-Mar-2026 09:01:11.831 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:01:11.901 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [10034] milliseconds
+16-Mar-2026 09:01:21.279 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 09:01:21.312 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 09:46:09.403 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 09:46:09.409 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 09:46:09.410 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 09:46:09.410 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 09:46:09.411 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 09:46:09.411 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 09:46:09.412 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 09:46:09.412 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 09:46:09.413 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 09:46:09.413 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:46:09.414 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:46:09.449 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 09:46:09.450 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 09:46:09.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 09:46:09.451 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 09:46:09.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 09:46:09.452 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 09:46:09.453 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 09:46:09.453 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 09:46:09.454 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 09:46:09.455 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 09:46:09.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 09:46:09.456 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:46:09.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:46:09.457 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 09:46:09.484 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 09:46:10.093 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:46:10.171 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1193] milliseconds
+16-Mar-2026 09:46:10.375 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 09:46:10.376 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 09:46:10.447 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 09:46:14.240 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 09:46:15.037 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 09:46:17.635 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 2596 ms
+16-Mar-2026 09:46:17.666 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [7,214] ms
+16-Mar-2026 09:46:17.666 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 09:46:17.754 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [87] ms
+16-Mar-2026 09:46:17.756 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 09:46:18.788 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,034] ms
+16-Mar-2026 09:46:18.788 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 09:46:18.889 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [101] ms
+16-Mar-2026 09:46:18.890 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 09:46:18.985 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [95] ms
+16-Mar-2026 09:46:18.985 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 09:46:19.057 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [72] ms
+16-Mar-2026 09:46:19.079 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:46:19.157 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [8984] milliseconds
+16-Mar-2026 09:46:54.633 INFO [main] org.apache.catalina.core.StandardServer.await A valid shutdown command was received via the shutdown port. Stopping the Server instance.
+16-Mar-2026 09:46:54.634 INFO [main] org.apache.coyote.AbstractProtocol.pause Pausing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:46:54.678 INFO [main] org.apache.catalina.core.StandardService.stopInternal Stopping service [Catalina]
+16-Mar-2026 09:46:54.727 INFO [main] org.apache.coyote.AbstractProtocol.stop Stopping ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:46:54.739 INFO [main] org.apache.coyote.AbstractProtocol.destroy Destroying ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:51:40.733 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version name:   Apache Tomcat/10.1.52
+16-Mar-2026 09:51:40.738 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server built:          Jan 23 2026 19:29:07 UTC
+16-Mar-2026 09:51:40.739 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Server version number: 10.1.52.0
+16-Mar-2026 09:51:40.739 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Name:               Windows 11
+16-Mar-2026 09:51:40.739 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log OS Version:            10.0
+16-Mar-2026 09:51:40.740 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Architecture:          amd64
+16-Mar-2026 09:51:40.740 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Java Home:             C:\Program Files\Java\jdk-24
+16-Mar-2026 09:51:40.742 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Version:           24.0.1+9-30
+16-Mar-2026 09:51:40.743 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log JVM Vendor:            Oracle Corporation
+16-Mar-2026 09:51:40.744 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_BASE:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:51:40.744 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log CATALINA_HOME:         C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:51:40.765 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.config.file=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\conf\logging.properties
+16-Mar-2026 09:51:40.767 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager
+16-Mar-2026 09:51:40.768 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djdk.tls.ephemeralDHKeySize=2048
+16-Mar-2026 09:51:40.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.protocol.handler.pkgs=org.apache.catalina.webresources
+16-Mar-2026 09:51:40.769 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dsun.io.useCanonCaches=false
+16-Mar-2026 09:51:40.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang=ALL-UNNAMED
+16-Mar-2026 09:51:40.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+16-Mar-2026 09:51:40.770 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.io=ALL-UNNAMED
+16-Mar-2026 09:51:40.771 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util=ALL-UNNAMED
+16-Mar-2026 09:51:40.771 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+16-Mar-2026 09:51:40.772 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: --add-opens=java.rmi/sun.rmi.transport=ALL-UNNAMED
+16-Mar-2026 09:51:40.773 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.base=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:51:40.774 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Dcatalina.home=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52
+16-Mar-2026 09:51:40.774 INFO [main] org.apache.catalina.startup.VersionLoggerListener.log Command line argument: -Djava.io.tmpdir=C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\temp
+16-Mar-2026 09:51:40.795 INFO [main] org.apache.catalina.core.AprLifecycleListener.lifecycleEvent The Apache Tomcat Native library which allows using OpenSSL was not found on the java.library.path: [C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Eclipse Adoptium\jdk-25.0.2.10-hotspot\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\MySQL\MySQL Server 8.0\bin;C:\mingw64\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Git\cmd;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\bin;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\Scripts\;C:\Users\N I T R O 5\AppData\Local\Programs\Python\Python312\;C:\Users\N I T R O 5\AppData\Local\Microsoft\WindowsApps;C:\Users\N I T R O 5\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files (x86)\Nmap;C:\Users\N I T R O 5\AppData\Roaming\npm;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\platform-tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\emulator;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools;C:\Users\N I T R O 5\AppData\Local\Android\Sdk\tools\bin;;.]
+16-Mar-2026 09:51:41.351 INFO [main] org.apache.coyote.AbstractProtocol.init Initializing ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:51:41.410 INFO [main] org.apache.catalina.startup.Catalina.load Server initialization in [1085] milliseconds
+16-Mar-2026 09:51:41.615 INFO [main] org.apache.catalina.core.StandardService.startInternal Starting service [Catalina]
+16-Mar-2026 09:51:41.616 INFO [main] org.apache.catalina.core.StandardEngine.startInternal Starting Servlet engine: [Apache Tomcat/10.1.52]
+16-Mar-2026 09:51:41.688 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deploying web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war]
+16-Mar-2026 09:51:41.733 INFO [main] org.apache.catalina.startup.ExpandWar.expand An expanded directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld] was found with a last modified time that did not match the associated WAR. It will be deleted.
+16-Mar-2026 09:51:45.691 INFO [main] org.apache.jasper.servlet.TldScanner.scanJars At least one JAR was scanned for TLDs yet contained no TLDs. Enable debug logging for this logger for a complete list of JARs that were scanned but no TLDs were found in them. Skipping unneeded JARs during scanning can improve startup time and JSP compilation time.
+16-Mar-2026 09:51:46.439 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Initializing Servlet 'dispatcher'
+16-Mar-2026 09:51:48.710 INFO [main] org.springframework.web.servlet.FrameworkServlet.initServletBean Completed initialization in 2268 ms
+16-Mar-2026 09:51:48.736 INFO [main] org.apache.catalina.startup.HostConfig.deployWAR Deployment of web application archive [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\SpringMvcHelloWorld.war] has finished in [7,045] ms
+16-Mar-2026 09:51:48.737 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs]
+16-Mar-2026 09:51:48.810 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\docs] has finished in [72] ms
+16-Mar-2026 09:51:48.811 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples]
+16-Mar-2026 09:51:49.900 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\examples] has finished in [1,090] ms
+16-Mar-2026 09:51:49.900 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager]
+16-Mar-2026 09:51:49.994 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\host-manager] has finished in [94] ms
+16-Mar-2026 09:51:49.994 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager]
+16-Mar-2026 09:51:50.102 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\manager] has finished in [108] ms
+16-Mar-2026 09:51:50.102 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deploying web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT]
+16-Mar-2026 09:51:50.168 INFO [main] org.apache.catalina.startup.HostConfig.deployDirectory Deployment of web application directory [C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\apache-tomcat-10.1.52\webapps\ROOT] has finished in [66] ms
+16-Mar-2026 09:51:50.186 INFO [main] org.apache.coyote.AbstractProtocol.start Starting ProtocolHandler ["http-nio-8080"]
+16-Mar-2026 09:51:50.247 INFO [main] org.apache.catalina.startup.Catalina.start Server startup in [8831] milliseconds
+16-Mar-2026 09:52:20.278 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/hone
+16-Mar-2026 09:52:20.302 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/hone.
+16-Mar-2026 09:52:39.125 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/style.css
+16-Mar-2026 09:52:39.129 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/script.js
+16-Mar-2026 09:52:39.129 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/dash-product.jpg
+16-Mar-2026 09:52:39.131 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/style.css.
+16-Mar-2026 09:52:39.131 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/script.js.
+16-Mar-2026 09:52:39.131 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/dash-product.jpg.
+16-Mar-2026 09:52:39.136 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/dashboard.jpg
+16-Mar-2026 09:52:39.138 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/dashboard.jpg.
+16-Mar-2026 09:52:39.147 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro2.jpg
+16-Mar-2026 09:52:39.147 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro1.jpg
+16-Mar-2026 09:52:39.151 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro1.jpg.
+16-Mar-2026 09:52:39.151 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro2.jpg.
+16-Mar-2026 09:52:39.153 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro4.jpg
+16-Mar-2026 09:52:39.153 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro3.jpg
+16-Mar-2026 09:52:39.157 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro6.jpg
+16-Mar-2026 09:52:39.157 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro5.jpg
+16-Mar-2026 09:52:39.159 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro3.jpg.
+16-Mar-2026 09:52:39.159 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro4.jpg.
+16-Mar-2026 09:52:39.161 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro5.jpg.
+16-Mar-2026 09:52:39.161 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro7.jpg
+16-Mar-2026 09:52:39.163 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro8.jpg
+16-Mar-2026 09:52:39.165 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro6.jpg.
+16-Mar-2026 09:52:39.167 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro7.jpg.
+16-Mar-2026 09:52:39.169 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro8.jpg.
+16-Mar-2026 09:52:39.169 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro9.jpg
+16-Mar-2026 09:52:39.171 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/pro10.jpg
+16-Mar-2026 09:52:39.173 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro9.jpg.
+16-Mar-2026 09:52:39.173 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi1.jpg
+16-Mar-2026 09:52:39.175 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/pro10.jpg.
+16-Mar-2026 09:52:39.175 WARNING [http-nio-8080-exec-4] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi1.jpg.
+16-Mar-2026 09:52:39.177 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi2.jpg
+16-Mar-2026 09:52:39.178 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi3.jpg
+16-Mar-2026 09:52:39.178 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi4.jpg
+16-Mar-2026 09:52:39.179 WARNING [http-nio-8080-exec-1] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi2.jpg.
+16-Mar-2026 09:52:39.183 WARNING [http-nio-8080-exec-10] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi3.jpg.
+16-Mar-2026 09:52:39.183 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi6.jpg
+16-Mar-2026 09:52:39.183 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi5.jpg
+16-Mar-2026 09:52:39.183 WARNING [http-nio-8080-exec-2] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi4.jpg.
+16-Mar-2026 09:52:39.185 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi7.jpg
+16-Mar-2026 09:52:39.186 WARNING [http-nio-8080-exec-5] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi5.jpg.
+16-Mar-2026 09:52:39.185 WARNING [http-nio-8080-exec-7] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi6.jpg.
+16-Mar-2026 09:52:39.186 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi7.jpg.
+16-Mar-2026 09:52:39.191 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/Pagi8.jpg
+16-Mar-2026 09:52:39.194 WARNING [http-nio-8080-exec-8] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/Pagi8.jpg.
+16-Mar-2026 09:52:39.194 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/img/front%20video.mp4
+16-Mar-2026 09:52:39.197 WARNING [http-nio-8080-exec-9] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/img/front%20video.mp4.
+16-Mar-2026 09:52:39.260 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/favicon.png
+16-Mar-2026 09:52:39.262 WARNING [http-nio-8080-exec-3] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/favicon.png.
+16-Mar-2026 09:55:05.877 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.DispatcherServlet.noHandlerFound No mapping for GET /SpringMvcHelloWorld/pagi2.html
+16-Mar-2026 09:55:05.877 WARNING [http-nio-8080-exec-6] org.springframework.web.servlet.mvc.support.DefaultHandlerExceptionResolver.handleNoHandlerFoundException No endpoint GET /SpringMvcHelloWorld/pagi2.html.
