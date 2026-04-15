@@ -16,13 +16,10 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
     <link rel="icon" href="favicon.png" />
-    <link rel="stylesheet" href="style.css" />
   </head>
  <style>
 
 * {
-  margin: 0;
-  padding: 0;
   box-sizing: border-box;
   font-family: "Poppins", sans-serif;
 }
@@ -290,12 +287,16 @@ header h1 {
           </li> 
 
           <li class="nav-item">
-            <a class="nav-link" href="${pageContext.request.contextPath}/register">
+            <a class="nav-link" href="${pageContext.request.contextPath}/signup">
             Register
             </a>
           </li>
 
-         
+          <li class="nav-item">
+            <a class="nav-link" href="${pageContext.request.contextPath}/login">
+            Login
+            </a>
+          </li>
 
         </ul>
       </div>

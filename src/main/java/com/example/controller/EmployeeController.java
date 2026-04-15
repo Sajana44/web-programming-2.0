@@ -1,39 +1,68 @@
-// package com.example.controller;
+package com.example.controller;
 
-// import com.example.model.Employee;
-// import com.example.service.EmployeeService;
-// import org.springframework.beans.factory.annotation.Autowired;
-// import org.springframework.stereotype.Controller;
-// import org.springframework.ui.Model;
-// import org.springframework.web.bind.annotation.GetMapping;
-// import org.springframework.web.bind.annotation.PostMapping;
-// import org.springframework.web.bind.annotation.RequestParam;
+import com.example.model.Employee;
+import com.example.service.EmployeeService;
+import com.example.dto.UserDTO;
+import jakarta.servlet.http.HttpSession;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
+import org.springframework.web.bind.annotation.*;
 
-// @Controller
-// public class EmployeeController {
+@Controller
+public class EmployeeController {
 
-//     @Autowired
-//     // Fixed: The type must be 'EmployeeService' (matching your import) 
-//     // and the variable name should be 'employeeService'.
-//     private EmployeeService employeeService;
+    @Autowired
+    private EmployeeService employeeService;
 
-//     @GetMapping("/register")
-//     public String showRegistrationForm() {
-//         return "employeeForm";
-//     }
+    // =========================
+    // SHOW EMPLOYEE FORM
+    // =========================
+    @GetMapping("/employee")
+    public String showEmployeeForm(HttpSession session) {
 
-//     @PostMapping("/register")
-//     public String registerEmployee(
-//             @RequestParam("name") String name,
-//             @RequestParam("email") String email,
-//             @RequestParam("contactNumber") String contactNumber,
-//             @RequestParam("position") String position,
-//             @RequestParam("address") String address,
-//             @RequestParam("age") int age,
-//             Model model) {
+        // ✅ CHECK LOGIN SESSION
+        UserDTO user = (UserDTO) session.getAttribute("loggedInUser");
 
-//         Employee employee = employeeService.registerEmployee(name, email, contactNumber, position, address, age);
-//         model.addAttribute("employee", employee);
-//         return "employeeSummary";
-//     }
-// }
+        if (user == null) {
+            return "redirect:/login";
+        }
+
+        return "employeeForm";
+    }
+
+    // =========================
+    // HANDLE EMPLOYEE FORM SUBMIT
+    // =========================
+    @PostMapping("/employee")
+    public String registerEmployee(
+            @RequestParam("name") String name,
+            @RequestParam("email") String email,
+            @RequestParam("contactNumber") String contactNumber,
+            @RequestParam("position") String position,
+            HttpSession session,
+            Model model) {
+
+        // ✅ CHECK LOGIN AGAIN (SECURITY)
+        UserDTO user = (UserDTO) session.getAttribute("loggedInUser");
+
+        if (user == null) {
+            return "redirect:/login";
+        }
+
+        try {
+            Employee employee = employeeService.registerEmployee(
+                    name, email, contactNumber, position
+            );
+
+            model.addAttribute("employee", employee);
+
+            // FINAL PAGE
+            return "employeeSummary";
+
+        } catch (Exception e) {
+            model.addAttribute("errorMessage", "Employee registration failed.");
+            return "employeeForm";
+        }
+    }
+}
