@@ -1,6 +1,7 @@
 package com.example.controller;
 
 import com.example.security.JwtUtil;
+import com.example.service.UserService;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
@@ -14,14 +15,17 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * Basic-auth style login endpoint.
+ * REST API authentication endpoints.
  *
  * POST /api/auth/login  { "username": "...", "password": "..." }
- *   -> 200 { "token": "<jwt>" } on success
+ *   -> 200 { "status": "success", "token": "<jwt>" } on success
  *   -> 401 { "status": "error", "message": "Invalid credentials" } on failure
  *
- * Credentials are hardcoded for the demo. Replace with a user store + hashed
- * passwords in any real application.
+ * POST /api/auth/register  { "username": "...", "password": "...", "email": "..." }
+ *   -> 200 { "status": "success", "token": "<jwt>" } on success
+ *   -> 400 { "status": "error", "message": "..." } on validation failure or duplicate username
+ *
+ * Authenticates against the users table in the database.
  */
 @RestController
 @RequestMapping("/api/auth")
@@ -29,27 +33,67 @@ public class AuthController {
 
     private static final Logger logger = LoggerFactory.getLogger(AuthController.class);
 
-    private static final String DEMO_USERNAME = "admin";
-    private static final String DEMO_PASSWORD = "password123";
-
     @Autowired
     private JwtUtil jwtUtil;
 
-    @PostMapping("/login")
-    public ResponseEntity<?> login(@RequestBody Map<String, String> body) {
+    @Autowired
+    private UserService userService;
+
+    @PostMapping("/register")
+    public ResponseEntity<?> register(@RequestBody Map<String, String> body) {
         String username = body.get("username");
         String password = body.get("password");
+        String email = body.get("email");
 
-        if (DEMO_USERNAME.equals(username) && DEMO_PASSWORD.equals(password)) {
+        if (username == null || username.isBlank()
+                || password == null || password.isBlank()
+                || email == null || email.isBlank()) {
+            logger.warn("API registration failed — missing required fields");
+            Map<String, Object> response = new HashMap<>();
+            response.put("status", "error");
+            response.put("message", "All fields are required (username, password, email)");
+            return ResponseEntity.badRequest().body(response);
+        }
+
+        if (password.length() < 6) {
+            logger.warn("API registration failed — password too short for user '{}'", username);
+            Map<String, Object> response = new HashMap<>();
+            response.put("status", "error");
+            response.put("message", "Password must be at least 6 characters");
+            return ResponseEntity.badRequest().body(response);
+        }
+
+        if (userService.registerUser(username, password, email)) {
             String token = jwtUtil.generateToken(username);
-            logger.info("Login success for user: {}", username);
+            logger.info("API registration success for user: {}", username);
             Map<String, Object> response = new HashMap<>();
             response.put("status", "success");
             response.put("token", token);
             return ResponseEntity.ok(response);
         }
 
-        logger.warn("Login failed for user: {}", username);
+        logger.warn("API registration failed — username '{}' already exists", username);
+        Map<String, Object> response = new HashMap<>();
+        response.put("status", "error");
+        response.put("message", "Username already exists");
+        return ResponseEntity.badRequest().body(response);
+    }
+
+    @PostMapping("/login")
+    public ResponseEntity<?> login(@RequestBody Map<String, String> body) {
+        String username = body.get("username");
+        String password = body.get("password");
+
+        if (userService.authenticate(username, password)) {
+            String token = jwtUtil.generateToken(username);
+            logger.info("API login success for user: {}", username);
+            Map<String, Object> response = new HashMap<>();
+            response.put("status", "success");
+            response.put("token", token);
+            return ResponseEntity.ok(response);
+        }
+
+        logger.warn("API login failed for user: {}", username);
         Map<String, Object> response = new HashMap<>();
         response.put("status", "error");
         response.put("message", "Invalid credentials");

@@ -1,76 +1,76 @@
 package com.example.controller;
 
+import com.example.security.JwtUtil;
 import com.example.service.UserService;
+import jakarta.servlet.http.HttpSession;
+import org.slf4j.Logger;
+import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
-import org.springframework.web.bind.annotation.*;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 
+/**
+ * Handles user registration, login, and logout.
+ * Stores the logged-in username and JWT token in the HTTP session.
+ * See AUTHENTICATION_DOCUMENTATION.md for full details.
+ */
 @Controller
 public class UserController {
+
+    private static final Logger logger = LoggerFactory.getLogger(UserController.class);
 
     @Autowired
     private UserService userService;
 
-    // SHOW LOGIN PAGE
+    @Autowired
+    private JwtUtil jwtUtil;
+
+    // ==================== LOGIN ====================
+
     @GetMapping("/login")
-    public String showLoginForm() {
-        return "Login";
+    public String showLoginPage() {
+        return "login";
     }
 
-    // HANDLE LOGIN FORM
     @PostMapping("/login")
-    public String handleLogin(
-            @RequestParam("email") String email,
+    public String login(
+            @RequestParam("username") String username,
             @RequestParam("password") String password,
-            jakarta.servlet.http.HttpSession session,
+            HttpSession session,
             Model model) {
 
-        if (userService.authenticateByEmail(email, password)) {
-            // Store user in session
-            com.example.dto.UserDTO user = userService.getUserByEmail(email);
-            session.setAttribute("loggedInUser", user);
-            // Redirect to employee form after successful login
-            return "redirect:/employee";
-        } else {
-            model.addAttribute("errorMessage", "Invalid email or password.");
-            return "Login";
+        if (userService.authenticate(username, password)) {
+            session.setAttribute("loggedInUser", username);
+            // Generate a JWT token and store it in the session so that the
+            // employee form's JavaScript fetch() can send it in the Authorization
+            // header when calling JWT-protected API endpoints like /api/register.
+            String token = jwtUtil.generateToken(username);
+            session.setAttribute("jwtToken", token);
+            return "redirect:/register";
         }
+
+        model.addAttribute("error", "Invalid username or password.");
+        return "login";
     }
 
-    // SHOW SIGNUP PAGE
+    // ==================== REGISTER (User Account) ====================
+
     @GetMapping("/signup")
-    public String showSignupForm() {
+    public String showSignupPage() {
         return "signup";
     }
 
-    // HANDLE SIGNUP FORM
-    @PostMapping("/signup")
-    public String handleSignup(
-            @RequestParam("firstName") String firstName,
-            @RequestParam("lastName") String lastName,
-            @RequestParam("email") String email,
-            @RequestParam("password") String password,
-            @RequestParam(value = "phone", required = false) String phone,
-            Model model) {
+    // User registration is now handled by the REST API at POST /api/auth/register
+    // (see AuthController). The signup form submits via JavaScript fetch().
 
-        if (firstName.isBlank() || lastName.isBlank() ||
-            email.isBlank() || password.isBlank()) {
+    // ==================== LOGOUT ====================
 
-            model.addAttribute("errorMessage", "Please fill all fields.");
-            return "signup";
-        }
-
-        try {
-            userService.registerUser(firstName, lastName, email, password, phone);
-
-            // ✅ FIXED FLOW → LOGIN FIRST
-            return "redirect:/login";
-
-        } catch (Exception e) {
-            e.printStackTrace();
-            model.addAttribute("errorMessage", e.getMessage());
-            return "signup";
-        }
+    @GetMapping("/logout")
+    public String logout(HttpSession session) {
+        session.invalidate();
+        return "redirect:/login?loggedOut=true";
     }
 }

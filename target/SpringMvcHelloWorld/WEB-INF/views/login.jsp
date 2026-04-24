@@ -17,8 +17,8 @@
         <% } %>
 
         <form action="${pageContext.request.contextPath}/login" method="post">
-            <label for="email">Email Address</label>
-            <input type="email" id="email" name="email" required>
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username" required>
 
             <label for="password">Password</label>
             <input type="password" id="password" name="password" required>

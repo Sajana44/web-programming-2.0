@@ -1,0 +1,164 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ------------------< com.example:SpringMvcHelloWorld >-------------------
+[INFO] Building Spring MVC Hello World 1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ war ]---------------------------------
+[INFO] 
+[INFO] >>> gatling:4.8.2:test (default-cli) > test-compile @ SpringMvcHelloWorld >>>
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ SpringMvcHelloWorld ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.10.1:compile (default-compile) @ SpringMvcHelloWorld ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ SpringMvcHelloWorld ---
+[WARNING] Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.10.1:testCompile (default-testCompile) @ SpringMvcHelloWorld ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< gatling:4.8.2:test (default-cli) < test-compile @ SpringMvcHelloWorld <<<
+[INFO] 
+[INFO] 
+[INFO] --- gatling:4.8.2:test (default-cli) @ SpringMvcHelloWorld ---
+[ERROR] System property (library.jansi.path, C:\Program Files\apache-maven-3.9.13-bin\apache-maven-3.9.13\lib\jansi-native') has a value that contains a whitespace and can't be propagated on Windows
+16:05:16,817 |-INFO in ch.qos.logback.classic.LoggerContext[default] - This is logback-classic version 1.4.14
+16:05:16,823 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - No custom configurators were discovered as a service.
+16:05:16,824 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - Trying to configure with ch.qos.logback.classic.joran.SerializedModelConfigurator
+16:05:16,829 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - Constructed configurator of type class ch.qos.logback.classic.joran.SerializedModelConfigurator
+16:05:16,831 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.scmo]
+16:05:16,833 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback.scmo]
+16:05:16,849 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - ch.qos.logback.classic.joran.SerializedModelConfigurator.configure() call lasted 6 milliseconds. ExecutionStatus=INVOKE_NEXT_IF_ANY
+16:05:16,849 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - Trying to configure with ch.qos.logback.classic.util.DefaultJoranConfigurator
+16:05:16,851 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - Constructed configurator of type class ch.qos.logback.classic.util.DefaultJoranConfigurator
+16:05:16,853 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Could NOT find resource [logback-test.xml]
+16:05:16,859 |-INFO in ch.qos.logback.classic.LoggerContext[default] - Found resource [logback.xml] at [file:/C:/Users/N%20I%20T%20R%20O%205/OneDrive/Documents/SpringMvcHelloWorld1/SpringMvcHelloWorld1/target/classes/logback.xml]
+16:05:16,862 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@2aa5fe93 - Resource [logback.xml] occurs multiple times on the classpath.
+16:05:16,862 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@2aa5fe93 - Resource [logback.xml] occurs at [file:/C:/Users/N%20I%20T%20R%20O%205/OneDrive/Documents/SpringMvcHelloWorld1/SpringMvcHelloWorld1/target/classes/logback.xml]
+16:05:16,862 |-WARN in ch.qos.logback.classic.util.DefaultJoranConfigurator@2aa5fe93 - Resource [logback.xml] occurs at [jar:file:/C:/Users/N%20I%20T%20R%20O%205/.m2/repository/io/gatling/gatling-maven-plugin/4.8.2/gatling-maven-plugin-4.8.2.jar!/logback.xml]
+16:05:17,369 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [CONSOLE]
+16:05:17,369 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.ConsoleAppender]
+16:05:17,397 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+16:05:17,491 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - Processing appender named [FILE]
+16:05:17,491 |-INFO in ch.qos.logback.core.model.processor.AppenderModelHandler - About to instantiate appender of type [ch.qos.logback.core.FileAppender]
+16:05:17,501 |-INFO in ch.qos.logback.core.model.processor.ImplicitModelHandler - Assuming default type [ch.qos.logback.classic.encoder.PatternLayoutEncoder] for [encoder] property
+16:05:17,501 |-INFO in ch.qos.logback.core.FileAppender[FILE] - File property is set to [application.log]
+16:05:17,508 |-INFO in ch.qos.logback.classic.model.processor.LoggerModelHandler - Setting level of logger [com.example] to INFO
+16:05:17,509 |-INFO in ch.qos.logback.classic.model.processor.RootLoggerModelHandler - Setting level of ROOT logger to INFO
+16:05:17,509 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [CONSOLE] to Logger[ROOT]
+16:05:17,511 |-INFO in ch.qos.logback.core.model.processor.AppenderRefModelHandler - Attaching appender named [FILE] to Logger[ROOT]
+16:05:17,511 |-INFO in ch.qos.logback.core.model.processor.DefaultProcessor@5c1a8622 - End of configuration.
+16:05:17,513 |-INFO in ch.qos.logback.classic.joran.JoranConfigurator@5ad851c9 - Registering current configuration as safe fallback point
+16:05:17,513 |-INFO in ch.qos.logback.classic.util.ContextInitializer@3b2cf7ab - ch.qos.logback.classic.util.DefaultJoranConfigurator.configure() call lasted 662 milliseconds. ExecutionStatus=DO_NOT_INVOKE_NEXT_IF_ANY
+
+2026-04-24 16:05:17 [main] INFO  i.g.c.config.GatlingConfiguration$ - Gatling will try to load 'gatling.conf' config file as ClassLoader resource.
+2026-04-24 16:05:19 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  akka.event.slf4j.Slf4jLogger - Slf4jLogger started
+Gatling 3.13.5 is available! (you're using 3.10.5)
+Simulation com.example.gatling.EmployeeFormSimulation started...
+2026-04-24 16:05:23 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initializing
+2026-04-24 16:05:23 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initializing
+2026-04-24 16:05:24 [GatlingSystem-akka.actor.default-dispatcher-5] INFO  i.g.c.stats.writer.ConsoleDataWriter - Initialized
+2026-04-24 16:05:24 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.stats.writer.LogFileDataWriter - Initialized
+2026-04-24 16:05:24 [gatling-1-2] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:25 [gatling-1-3] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:26 [gatling-1-4] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:27 [gatling-1-5] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:28 [gatling-1-6] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+
+================================================================================
+2026-04-24 10:20:29 GMT                                       5s elapsed
+---- Requests ------------------------------------------------------------------
+> Global                                                   (OK=0      KO=10    )
+> Sign Up Test User                                        (OK=0      KO=5     )
+> Login to Get JWT                                         (OK=0      KO=5     )
+---- Errors --------------------------------------------------------------------
+> j.n.ConnectException: Connection refused: getsockopt               10 (66.67%)
+> Submit Employee Form: Failed to build request: No attribute na      5 (33.33%)
+med 'jwtToken' is defined 
+
+---- Register Employee ---------------------------------------------------------
+[#####################################                                     ] 50%
+          waiting: 5      / active: 0      / done: 5     
+================================================================================
+
+2026-04-24 16:05:29 [gatling-1-7] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:30 [gatling-1-8] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:31 [gatling-1-9] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:32 [gatling-1-10] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:32 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.c.c.inject.open.OpenWorkload - Scenario io.gatling.core.scenario.Scenario@54e6392e has finished injecting
+2026-04-24 16:05:32 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All scenarios have finished injecting
+2026-04-24 16:05:33 [gatling-1-11] ERROR i.g.http.action.HttpRequestAction - 'Submit Employee Form' failed to execute: No attribute named 'jwtToken' is defined
+2026-04-24 16:05:33 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - All users of scenario Register Employee are stopped
+2026-04-24 16:05:33 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  i.g.core.controller.inject.Injector - Stopping
+2026-04-24 16:05:33 [GatlingSystem-akka.actor.default-dispatcher-8] INFO  i.gatling.core.controller.Controller - Injector has stopped, initiating graceful stop
+
+================================================================================
+2026-04-24 10:20:33 GMT                                       9s elapsed
+---- Requests ------------------------------------------------------------------
+> Global                                                   (OK=0      KO=20    )
+> Sign Up Test User                                        (OK=0      KO=10    )
+> Login to Get JWT                                         (OK=0      KO=10    )
+---- Errors --------------------------------------------------------------------
+> j.n.ConnectException: Connection refused: getsockopt               20 (66.67%)
+> Submit Employee Form: Failed to build request: No attribute na     10 (33.33%)
+med 'jwtToken' is defined 
+
+---- Register Employee ---------------------------------------------------------
+[##########################################################################]100%
+          waiting: 0      / active: 0      / done: 10    
+================================================================================
+
+Simulation com.example.gatling.EmployeeFormSimulation completed in 9 seconds
+2026-04-24 16:05:33 [GatlingSystem-akka.actor.default-dispatcher-7] INFO  akka.actor.CoordinatedShutdown - Running CoordinatedShutdown with reason [ActorSystemTerminateReason]
+Parsing log file(s)...
+2026-04-24 16:05:33 [main] INFO  i.g.charts.stats.LogFileReader$ - Collected List(C:\Users\N I T R O 5\OneDrive\Documents\SpringMvcHelloWorld1\SpringMvcHelloWorld1\target\gatling\employeeformsimulation-20260424102023038\simulation.log) from employeeformsimulation-20260424102023038
+2026-04-24 16:05:33 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass
+2026-04-24 16:05:33 [main] INFO  i.gatling.charts.stats.LogFileReader - First pass done: read 53 lines
+2026-04-24 16:05:33 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass
+2026-04-24 16:05:33 [main] INFO  i.gatling.charts.stats.LogFileReader - Second pass: read 53 lines
+Parsing log file(s) done in 0s.
+Generating reports...
+
+================================================================================
+---- Global Information --------------------------------------------------------
+> request count                                         20 (OK=0      KO=20    )
+> min response time                                      2 (OK=-      KO=2     )
+> max response time                                     24 (OK=-      KO=24    )
+> mean response time                                     4 (OK=-      KO=4     )
+> std deviation                                          5 (OK=-      KO=5     )
+> response time 50th percentile                          3 (OK=-      KO=3     )
+> response time 75th percentile                          4 (OK=-      KO=4     )
+> response time 95th percentile                          6 (OK=-      KO=6     )
+> response time 99th percentile                         20 (OK=-      KO=20    )
+> mean requests/sec                                  2.222 (OK=-      KO=2.222 )
+---- Response Time Distribution ------------------------------------------------
+> t < 800 ms                                             0 (  0%)
+> 800 ms <= t < 1200 ms                                  0 (  0%)
+> t >= 1200 ms                                           0 (  0%)
+> failed                                                20 (100%)
+---- Errors --------------------------------------------------------------------
+> j.n.ConnectException: Connection refused: getsockopt               20 (66.67%)
+> Submit Employee Form: Failed to build request: No attribute na     10 (33.33%)
+med 'jwtToken' is defined 
+================================================================================
+
+Reports generated, please open the following file: file:///C:/Users/N%20I%20T%20R%20O%205/OneDrive/Documents/SpringMvcHelloWorld1/SpringMvcHelloWorld1/target/gatling/employeeformsimulation-20260424102023038/index.html
+Global: max of response time is less than 5000.0 : true (actual : 24.0)
+Global: percentage of successful events is greater than 95.0 : false (actual : 0.0)
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  20.826 s
+[INFO] Finished at: 2026-04-24T16:05:33+05:45
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal io.gatling:gatling-maven-plugin:4.8.2:test (default-cli) on project SpringMvcHelloWorld: Gatling simulation assertions failed !: ForkException -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
