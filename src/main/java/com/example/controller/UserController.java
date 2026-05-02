@@ -1,76 +1,93 @@
 package com.example.controller;
 
-import com.example.security.JwtUtil;
+import com.example.dto.UserDTO;
 import com.example.service.UserService;
-import jakarta.servlet.http.HttpSession;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestParam;
+import org.springframework.web.bind.annotation.*;
 
-/**
- * Handles user registration, login, and logout.
- * Stores the logged-in username and JWT token in the HTTP session.
- * See AUTHENTICATION_DOCUMENTATION.md for full details.
- */
+import java.util.List;
+import java.util.Map; 
 @Controller
 public class UserController {
-
-    private static final Logger logger = LoggerFactory.getLogger(UserController.class);
 
     @Autowired
     private UserService userService;
 
-    @Autowired
-    private JwtUtil jwtUtil;
-
-    // ==================== LOGIN ====================
-
-    @GetMapping("/login")
-    public String showLoginPage() {
-        return "login";
+    // =========================
+    // WEB: HOME
+    // =========================
+    @GetMapping("/")
+    public String home() {
+        return "redirect:/signup";
     }
 
-    @PostMapping("/login")
-    public String login(
-            @RequestParam("username") String username,
-            @RequestParam("password") String password,
-            HttpSession session,
-            Model model) {
-
-        if (userService.authenticate(username, password)) {
-            session.setAttribute("loggedInUser", username);
-            // Generate a JWT token and store it in the session so that the
-            // employee form's JavaScript fetch() can send it in the Authorization
-            // header when calling JWT-protected API endpoints like /api/register.
-            String token = jwtUtil.generateToken(username);
-            session.setAttribute("jwtToken", token);
-            return "redirect:/register";
-        }
-
-        model.addAttribute("error", "Invalid username or password.");
-        return "login";
-    }
-
-    // ==================== REGISTER (User Account) ====================
-
+    // =========================
+    // WEB: SIGNUP PAGE
+    // =========================
     @GetMapping("/signup")
-    public String showSignupPage() {
+    public String showSignupForm() {
         return "signup";
     }
 
-    // User registration is now handled by the REST API at POST /api/auth/register
-    // (see AuthController). The signup form submits via JavaScript fetch().
+    // =========================
+    // WEB: SIGNUP SUBMIT
+    // =========================
+    @PostMapping("/signup")
+    public String handleSignup(
+            @RequestParam("firstName") String firstName,
+            @RequestParam("lastName") String lastName,
+            @RequestParam("email") String email,
+            @RequestParam("password") String password,
+            @RequestParam(value = "phone", required = false) String phone,
+            Model model) {
 
-    // ==================== LOGOUT ====================
+        if (firstName.isBlank() || lastName.isBlank() ||
+            email.isBlank() || password.isBlank()) {
 
-    @GetMapping("/logout")
-    public String logout(HttpSession session) {
-        session.invalidate();
-        return "redirect:/login?loggedOut=true";
+            model.addAttribute("errorMessage", "Please fill all fields.");
+            return "signup";
+        }
+
+        userService.registerUser(firstName, lastName, email, password, phone);
+        return "redirect:/login";
     }
+
+    // ======================================================
+    // ================= POSTMAN APIs =======================
+    // ======================================================
+
+    // GET ALL USERS (POSTMAN)
+    @GetMapping("/api/users")
+    @ResponseBody
+    public List<UserDTO> getAllUsers() {
+        return userService.getAllUsers();
+    }
+
+    // SIGNUP USER (POSTMAN)
+    @PostMapping("/api/users/signup")
+@ResponseBody
+public Map<String, String> signupAPI(@RequestBody UserDTO user) {
+
+    boolean success = userService.registerUser(
+            user.getFirstName(),
+            user.getLastName(),
+            user.getEmail(),
+            user.getPassword(),
+            user.getPhone()
+    );
+
+    if (!success) {
+        return Map.of(
+                "status", "error",
+                "message", "User already exists"
+        );
+    }
+
+    return Map.of(
+            "status", "success",
+            "message", "User registered successfully"
+    );
+}
 }

@@ -2,24 +2,15 @@ package com.example.service;
 
 import com.example.dao.UserDAO;
 import com.example.dto.UserDTO;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 
 import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
-import java.security.NoSuchAlgorithmException;
 import java.util.HexFormat;
+import java.util.List;
 
-/**
- * Handles user registration and authentication.
- * Passwords are hashed with SHA-256 before storage.
- * See AUTHENTICATION_DOCUMENTATION.md for full details.
- */
 @Service
 public class UserService {
-
-    private static final Logger logger = LoggerFactory.getLogger(UserService.class);
 
     private final UserDAO userDAO;
 
@@ -27,49 +18,73 @@ public class UserService {
         this.userDAO = userDAO;
     }
 
-    /**
-     * Register a new user. Returns true on success, false if username already exists.
-     */
-    public boolean registerUser(String username, String password, String email) {
-        if (userDAO.findByUsername(username) != null) {
-            logger.warn("Registration failed — username '{}' already exists", username);
-            return false;
-        }
+    // =========================
+    // REGISTER USER (UNCHANGED)
+    // =========================
+    
+public boolean registerUser(String firstName, String lastName, String email, String password, String phone) {
 
-        String hashedPassword = hashPassword(password);
-        UserDTO user = new UserDTO(username, hashedPassword, email);
-        userDAO.save(user);
-        logger.info("User '{}' registered successfully", username);
-        return true;
-    }
-
-    /**
-     * Authenticate a user. Returns true if credentials are valid.
-     */
-    public boolean authenticate(String username, String password) {
-        UserDTO user = userDAO.findByUsername(username);
-        if (user == null) {
-            logger.warn("Login failed — user '{}' not found", username);
-            return false;
-        }
-
-        String hashedPassword = hashPassword(password);
-        if (hashedPassword.equals(user.getPassword())) {
-            logger.info("Login successful for user '{}'", username);
-            return true;
-        }
-
-        logger.warn("Login failed — incorrect password for user '{}'", username);
+    // 🔥 CHECK BY EMAIL (NOT username)
+    if (userDAO.findByEmail(email) != null) {
         return false;
     }
 
-    private String hashPassword(String password) {
+    String username = firstName + "_" + lastName;
+
+    String hashedPassword = hashPassword(password);
+
+    UserDTO user = new UserDTO(
+            username,
+            hashedPassword,
+            email,
+            firstName,
+            lastName,
+            phone
+    );
+
+    return userDAO.save(user) != null;
+}
+    // =========================
+    // GET USER
+    // =========================
+    public UserDTO getUserByEmail(String email) {
+        return userDAO.findByEmail(email);
+    }
+
+    public List<UserDTO> getAllUsers() {
+        return userDAO.getAllUsers();
+    }
+
+    // =========================
+    // AUTHENTICATION ( FIXED )
+    // =========================
+    public boolean authenticate(String usernameOrEmail, String password) {
+        // Try finding by email first
+        UserDTO user = userDAO.findByEmail(usernameOrEmail);
+        
+        // If not found, try finding by username
+        if (user == null) {
+            user = userDAO.findByUsername(usernameOrEmail);
+        }
+
+        // If user exists, hash the provided password and compare
+        if (user != null) {
+            String hashedInput = hashPassword(password);
+            return user.getPassword().equals(hashedInput);
+        }
+        return false;
+    }
+
+    // =========================
+    // HASH FUNCTION (KEEP AS IS)
+    // =========================
+    public String hashPassword(String password) {
         try {
             MessageDigest digest = MessageDigest.getInstance("SHA-256");
             byte[] hash = digest.digest(password.getBytes(StandardCharsets.UTF_8));
             return HexFormat.of().formatHex(hash);
-        } catch (NoSuchAlgorithmException e) {
-            throw new RuntimeException("SHA-256 algorithm not available", e);
+        } catch (Exception e) {
+            throw new RuntimeException(e);
         }
     }
 }

@@ -1,3 +1,4 @@
+<%@ taglib uri="jakarta.tags.core" prefix="c" %>
 <!doctype html>
 <html lang="en">
   <head>
@@ -6,16 +7,17 @@
     <title>Sajana Cosmetics</title>
     <!-- FAVICON -->
     <!-- Latest compiled and minified CSS -->
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
+  <link rel="icon" href="favicon.png" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <link rel="stylesheet" href="style.css" />
     
 
     <!-- Latest compiled JavaScript -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
-    <link rel="icon" href="favicon.png" />
   </head>
  <style>
 
@@ -304,70 +306,18 @@ header h1 {
     </div>
     </nav>
 
-    <!-- Nav without BootStrap -->
 
-    <!-- <nav class="navbar">
-      <div class="logo">Sajana <span>Cosmetics</span></div>
-
-      <ul class="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Shop</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="Contact.html">Contact</a></li>
-        <li><a href="#">Cart</a></li>
-      </ul>
-      <div class="hamburger">☰</div>
-    </nav> -->
 
     <!-- Nav ends -->
     <header id="main-header">
       <video autoplay loop muted playsinline>
-        <source src="img/front video.mp4" />
+        <source src="${pageContext.request.contextPath}/resources/videos/frontvideo.mp4" type="video/mp4">
+        
       </video>
       <h1>Your Everyday Skin Care Products.</h1>
     </header>
 
-    <!-- <section class="intro" id="home">
-      <div class="container grid-2 fade-in">
-        <div>
-          <h1>
-            Our products designed to maintain and improve skin health and
-            appearance
-          </h1>
-          <p>
-            Providing clear labeling of ingredients, manufacturing dates, and
-            expiry dates helps ensure product safety and transparency.
-          </p>
-          <a href="#Products" class="btn primary"> Our Products</a>
-        </div>
-        <img src="front.jpg" class="main-img" />
-      </div>
-    </section> -->
-
-    <!-- Dashboard starts -->
-
-    <!-- <div class="grid-container">
-      <div class="box" style="grid-area: box-1">
-        <h2>4,875</h2>
-        <p>Happy Customers</p>
-      </div>
-
-      <div class="box" style="grid-area: box-2">
-        <h3>New Users</h3>
-        <h1>7K</h1>
-        <span class="green">+10%</span>
-      </div>
-      <div class="box" style="grid-area: box-3">
-        <h3>Natural beauty products made with love and care.</h3>
-      </div>
-      <div class="box" style="grid-area: box-4">
-        <img src="img/dashboard.jpg" alt="main image" />
-      </div>
-      <div class="box" style="grid-area: box-5">
-        <h2>Glow Naturally With Sajana Cosmetics</h2>
-        <p>Premium skincare & makeup designed for everyday beauty.</p>
-      </div>
-    </div> -->
+  
 
     <!-- HTML -->
     <div class="dashboard">
@@ -532,147 +482,35 @@ header h1 {
 
 
     <!--  Pagination products -->
-      <!-- PRODUCTS -->
+<!-- PRODUCTS -->
 <section id="products" class="container mt-5">
 <h2 class="text-center mb-4">Our Top Products</h2>
 
 <div class="row g-4">
-
-<!-- Product 1 -->
-<div class="col-md-4 col-lg-3 mb-4">
-<div class="card product-card">
-<a href="product1.html">
-<img src="img/Pagi1.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h5>Liquid Foundation</h5>
-<p>Rs. 2200</p>
-<button class="btn btn-dark">Add to Cart</button>
-</div>
-</div>
-</div>
-
-<!-- Product 2 -->
-<div class="col-md-4 col-lg-3 mb-4">
-<div class="card product-card">
-<a href="product2.html"></a>
-<img src="img/Pagi2.jpg" class="card-img-top">
-<div class="card-body text-center">
-<h5>Matte Lipstick</h5>
-<p>Rs. 1500</p>
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
-</div>
-
-<!-- Product 3 -->
-<div class="col-md-4 col-lg-3 mb-4">
-<div class="card product-card">
-<a href="product3.html">
-<img src="img/Pagi3.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h5>Volume Mascara</h5>
-<p>Rs. 1800</p>
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
-</div>
-
-<!-- Product 4 -->
-<div class="col-md-4 col-lg-3 mb-4">
-<div class="card product-card">
-<a href="product4.html">
-<img src="img/Pagi4.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h5>Vitamin C Serum</h5>
-<p>Rs. 2500</p>
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
-</div>
-
-<!-- Product 5 -->
-<div class="col-md-4 col-lg-3 mb-4">
-<div class="card product-card">
-<a href="product5.html">
-<img src="img/Pagi5.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h5>Blush Palette</h5>
-<p>Rs. 1700</p>
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
-</div>
-<!-- product 6 -->
-<div class="col-md-4 col-lg-3 mb-4">
-<div class="card product-card">
-<a href="product6.html">
-<img src="img/Pagi6.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h6>Hand Cream</h6>
-<p>Rs. 1400</p>
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
-</div>
-<!-- Product 7 -->
-<div class="col-md-4 col-lg-3 mb-4">    
-<div class="card product-card">
-<a href="product7.html">
-<img src="img/Pagi7.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h7>Hair Mask</h7>
-<p>Rs. 2900</p> 
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
-</div>
-<!-- Product 8 -->
-<div class="col-md-4 col-lg-3 mb-4">    
-<div class="card product-card">
-<a href="product8.html">
-<img src="img/Pagi8.jpg" class="card-img-top">
-</a>
-<div class="card-body text-center">
-<h8>Toner</h8>
-<p>Rs. 1100</p> 
-<button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
-</div>
-</div>
+  <c:forEach var="product" items="${products}">
+    <!-- Dynamic Product -->
+    <div class="col-md-4 col-lg-3 mb-4">
+      <div class="card product-card">
+        <a href="#">
+          <img src="${pageContext.request.contextPath}${product.imagePath}" class="card-img-top" alt="${product.name}">
+        </a>
+        <div class="card-body text-center">
+          <h5>${product.name}</h5>
+          <!-- Mute the offer badge if offer is present -->
+          <c:if test="${not empty product.offer}">
+            <span class="badge bg-danger mb-2">${product.offer}</span>
+          </c:if>
+          <p>${product.description}</p>
+          <p class="fw-bold">Rs. ${product.price}</p>
+          <button class="btn btn-dark" onclick="addToCart()">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </c:forEach>
 </div>
 </section>
 
-    <!-- PAGINATION -->
-    <!-- <ul class="pagination justify-content-center mt-5" id="pagination">
-      <li class="page-item">
-        <a class="page-link" href="#" id="prevBtn">Previous</a>
-      </li>
-
-      <li class="page-item active">
-        <a class="page-link page-number" href="pagi1.html">1</a>
-      </li>
-
-      <li class="page-item">
-        <a class="page-link page-number" href="pagi2.html">2</a>
-      </li>
-
-      <li class="page-item">
-        <a class="page-link page-number" href="pagi3.html">3</a>
-      </li>
-
-      <li class="page-item">
-        <a class="page-link page-number" href="pagi4.html">3</a>
-      </li>
-
-      <li class="page-item">
-        <a class="page-link" href="#" id="nextBtn">Next</a>
-      </li>
-    </ul> -->
+  
 
 
 <ul class="pagination justify-content-center">
